@@ -1,8 +1,8 @@
 *{
- display: flex;
  position: absolute;
  background-color: #000;
  color: #fff;
  font-family: Inter;
  font-size: 1rem;
+ margin: 2rem;
 }
